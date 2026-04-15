@@ -33,8 +33,15 @@ export default function Portfolio() {
       setIsMenuOpen(false);
     }
   };
-
   const projects = [
+    {
+      title: "JSE Financial Health Scoring Engine",
+      period: "2026",
+      description: "Ingested 5 years of financial statements for 23 JSE-listed companies via yfinance API into SQLite. Engineered 42 features across liquidity, leverage, profitability, and cash flow. Trained XGBoost multi-class classifier (F1: 0.569) — outperforming rule-based Altman Z-Score baseline. Flagged Pick n Pay as most at-risk, consistent with real-world R4bn emergency rights issue in 2024. Deployed 5-chart interactive React + Recharts dashboard to GitHub Pages.",
+      tech: ["Python", "XGBoost", "React", "Recharts", "SQLite", "yfinance"],
+      icon: <TrendingUp className="w-6 h-6" />,
+      github: "https://github.com/LomaniSino/financial-health-engine"
+    },
     {
       title: "Numerical Modelling of Volatility Options Using Rough Volatility Models with a focus on Pricing and Hedging",
       period: "Current",
